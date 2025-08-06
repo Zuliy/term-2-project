@@ -1,0 +1,194 @@
+[
+[
+    {
+        "id": "1",
+        "img": "images/product-thumb-1.png",
+        "name": "Whole wheat sandwich bread",
+        "price": 18,
+        "orgPrice": 24,
+        "stock": 9,
+        "quantity": 0,
+        "inStock": true 
+    },
+    {
+        "id": "2",
+        "img": "images/product-thumb-2.png",
+        "name": "Whole Grain Oatmeal",
+        "price": 50,
+        "orgPrice": 54,
+        "stock": 5,
+        "quantity": 0,
+        "inStock": true
+
+    },
+    {
+        "id": "3",
+        "img": "images/product-thumb-3.png",
+        "name": "Sharp Cheddar Cheese Block",
+        "price": 12,
+        "orgPrice": 14,
+        "stock": 3,
+        "quantity": 0,
+        "inStock": true
+
+    },
+    {
+        "id": "4",
+        "img": "images/product-thumb-4.png",
+        "name": "Organic Baby Spinach",
+        "price": 18,
+        "orgPrice": 24,
+        "stock": 6,
+        "quantity": 0,
+        "inStock": true
+    },
+
+
+ {
+        "id": "5",
+        "img": "images/product-thumb-10.png",
+        "name": "Organic Baby Spinach",
+        "price": 18,
+        "orgPrice": 24,
+        "stock": 7,
+        "quantity": 0,
+        "inStock": true
+    }
+],
+[
+    {
+        "id": "6",
+        "img": "images/product-thumb-10.png",
+        "name": "Greek style plain yoghurt",
+        "price": 18,
+        "orgPrice": 24,
+        "stock": 7,
+        "quantity": 0,
+        "inStock": true
+    },
+    {
+        "id": "7",
+        "img": "images/product-thumb-11.png",
+        "name": "Pure Squeezed no pulp orange juice",
+        "price": 18,
+        "orgPrice": 24,
+        "stock": 8,
+        "quantity": 0,
+        "inStock": true
+    },
+    {
+        "id": "8",
+        "img": "images/product-thumb-12.png",
+        "name": "fesh oranges",
+        "price": 18,
+        "orgPrice": 24,
+        "stock": 7,
+        "quantity": 0,
+        "inStock": true
+    },
+    {
+        "id": "9",
+        "img": "images/product-thumb-13.png",
+        "name": "gourmet dark chocolate bars",
+        "price": 18,
+        "orgPrice": 24,
+        "stock": 7,
+        "quantity": 0,
+        "inStock": true
+    },
+    {
+        "id": "10",
+        "img": "images/product-thumb-14.png",
+        "name": "fresh green celery",
+        "price": 18,
+        "orgPrice": 24,
+        "stock": 7,
+        "quantity": 0,
+        "inStock": true
+    },
+    {
+        "id": "11",
+        "img": "images/product-thumb-15.png",
+        "name": "sandwoch bread",
+        "price": 18,
+        "orgPrice": 24,
+        "stock": 7,
+        "quantity": 0,
+        "inStock": true
+    },
+    {
+        "id": "12",
+        "img": "images/product-thumb-16.png",
+        "name": "honeycrisp apples",
+        "price": 18,
+        "orgPrice": 24,
+        "stock": 7,
+        "quantity": 0,
+        "inStock": true
+    },
+    {
+        "id": "13",
+        "img": "images/product-thumb-17.png",
+        "name": "Whole wheat sandwich bread",
+        "price": 18,
+        "orgPrice": 24,
+        "stock": 7,
+        "quantity": 0,
+        "inStock": true
+    },
+    {
+        "id": "14",
+        "img": "images/product-thumb-18.png",
+        "name": "Honeycrisp Apples",
+        "price": 18,
+        "orgPrice": 24,
+        "stock": 7,
+        "quantity": 0,
+        "inStock": true
+    }
+],
+[
+  {
+        "id": "15",
+        "img": "images/product-thumb-18.png",
+        "name": "Sandwich Bread",
+        "price": 20,
+        "orgPrice": 25,
+        "stock": 17,
+        "quantity": 0,
+        "inStock": true
+    },
+     {
+        "id": "15",
+        "img": "images/product-thumb-18.png",
+        "name": "Sandwich Bread",
+        "price": 20,
+        "orgPrice": 25,
+        "stock": 17,
+        "quantity": 0,
+        "inStock": true
+    },
+     {
+        "id": "15",
+        "img": "images/product-thumb-18.png",
+        "name": "Sandwich Bread",
+        "price": 20,
+        "orgPrice": 25,
+        "stock": 17,
+        "quantity": 0,
+        "inStock": true
+    }   
+],
+[
+   {
+        "id": "16",
+        "img": "images/product-thumb-18.png",
+        "name": "Sandwich Bread",
+        "price": 20,
+        "orgPrice": 25,
+        "stock": 17,
+        "quantity": 0,
+        "inStock": true
+    } 
+]
+]
